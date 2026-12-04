@@ -1,0 +1,40 @@
+
+# Gikomba Stall Sales and Stock Analysis
+
+Name: Brian Billion  
+Cohort: [Insert your PLP cohort]
+
+## Business Problem
+
+Wanjiku operates a fresh-produce stall at Gikomba Market. She has recorded her daily sales for two weeks and maintains a basic stock record. However, she needs to understand how her business is performing, whether sales are growing, which days generate the most revenue, and which products require restocking. This project uses core Python to analyse her sales performance, compare weekly and weekday/weekend sales, classify daily performance, identify products requiring replenishment, and calculate gross profit margins. The findings are intended to help Wanjiku make informed business decisions, improve inventory management and increase profitability.
+
+## How to Run
+
+Open the analysis notebook in Google Colab:
+
+[Open in Google Colab](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/plp-da-a1-gikomba-stall-analysis/blob/main/stall_analysis.ipynb)
+
+Replace YOUR-GITHUB-USERNAME with your actual GitHub username.
+
+## Top Three Findings
+
+1. **Positive sales growth:** Week 2 generated KES 24,400 compared to KES 22,050 in Week 1, representing a 10.66% increase.
+
+2. **Weekend sales outperform weekdays:** Average weekend sales were KES 4,900 compared to KES 2,685 on weekdays, an 82.50% increase.
+
+3. **Restocking is necessary:** Tomatoes (18 kg) and Sukuma (9 kg) are below their respective reorder levels of 25 kg and 15 kg.
+
+## Project Files
+
+- `README.md` – Project overview and key findings.
+- `stall_analysis.ipynb` – Python analysis, calculations, performance report and recommendations.
+
+## Tools Used
+
+- Python
+- Google Colab
+- GitHub
+
+## Conclusion
+
+The analysis shows that Wanjiku's stall is experiencing positive sales growth, with weekends contributing significantly to revenue. Prioritising stock replenishment, particularly tomatoes and sukuma, and preparing for weekend demand can help improve business performance.
